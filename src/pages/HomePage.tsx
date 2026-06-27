@@ -16,7 +16,7 @@ export default function HomePage() {
             description="Estruturamos investimentos imobiliários com base em dados e inteligência, criando portfólios focados em crescimento real."
             primaryButton={{ text: "Iniciar Candidatura", href: "/application" }}
             secondaryButton={{ text: "Explorar Framework", href: "/#framework" }}
-            imageSrc="http://img.b2bpic.net/free-photo/modern-data-visualization-tech-office_23-2151964665.jpg"
+            imageSrc="https://images.pexels.com/photos/17144737/pexels-photo-17144737.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=17144737"
           />
         </SectionErrorBoundary>
       </div>
