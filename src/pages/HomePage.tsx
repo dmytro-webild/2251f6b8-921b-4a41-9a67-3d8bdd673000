@@ -64,7 +64,7 @@ export default function HomePage() {
             groups={[
               {
                 title: "Direcção Estratégica",                members: [
-                  { name: "Ruben Von-Haffe", role: "Fundador & Consultor Estratégico", detail: "10+ anos em mercados financeiros. Especialista em engenharia financeira imobiliária.", imageSrc: "http://img.b2bpic.net/free-photo/confident-handsome-middle-aged-entrepreneur_1262-4871.jpg" },
+                  { name: "Ruben Von-Haffe", role: "Fundador & Consultor Estratégico", detail: "10+ anos em mercados financeiros. Especialista em engenharia financeira imobiliária.", imageSrc: "https://storage.googleapis.com/webild/users/user_3FgizJPnF6WQDxjt1WXtWpNAETJ/uploaded-1782580962362-bo7siijh.png" },
                   { name: "Equipa CPS", role: "Comunicação Institucional", detail: "Liderança de marca e relação com investidores.", imageSrc: "http://img.b2bpic.net/free-photo/smiling-businessman-standing-airport-terminal_107420-85070.jpg" },
                 ]
               }
