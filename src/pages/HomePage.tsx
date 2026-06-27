@@ -3,8 +3,8 @@ import ContactCta from '@/components/sections/contact/ContactCta';
 import FeaturesImageBento from '@/components/sections/features/FeaturesImageBento';
 import HeroBrand from '@/components/sections/hero/HeroBrand';
 import TeamListCards from '@/components/sections/team/TeamListCards';
-import { BarChart, Database, Globe } from "lucide-react";
 import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
+import { Database, Globe, BarChart } from "lucide-react";
 
 export default function HomePage() {
   return (
