@@ -124,8 +124,6 @@ export default function HomePage() {
               imageSrc: "http://img.b2bpic.net/free-photo/smiling-businessman-standing-airport-terminal_107420-85070.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/modern-data-visualization-tech-office_23-2151964665.jpg?_wi=2",
-          imageAlt: "business executive portrait",
         },
       ]}
       description="Profissionais dedicados à excelência operacional e à criação de valor a longo prazo para investidores institucionais."
