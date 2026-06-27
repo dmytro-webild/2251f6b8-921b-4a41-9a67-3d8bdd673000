@@ -22,7 +22,7 @@ export default function HomePage() {
         text: "Explorar Framework",
         href: "/#framework",
       }}
-      imageSrc="http://img.b2bpic.net/free-photo/modern-data-visualization-tech-office_23-2151964665.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/modern-data-visualization-tech-office_23-2151964665.jpg?_wi=1"
     />
     </SectionErrorBoundary>
   </div>
@@ -124,7 +124,7 @@ export default function HomePage() {
               imageSrc: "http://img.b2bpic.net/free-photo/smiling-businessman-standing-airport-terminal_107420-85070.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/modern-data-visualization-tech-office_23-2151964665.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/modern-data-visualization-tech-office_23-2151964665.jpg?_wi=2",
           imageAlt: "business executive portrait",
         },
       ]}
