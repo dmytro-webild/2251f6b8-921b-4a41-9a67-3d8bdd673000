@@ -48,7 +48,7 @@ export default function HomePage() {
               { title: "Portugal", description: "Golden Visa, arrendamento curto, valorização costeira.", imageSrc: "https://images.pexels.com/photos/16061716/pexels-photo-16061716.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=16061716" },
               { title: "Cabo Verde", description: "Rendimento emergente, turismo e acessibilidade.", imageSrc: "https://images.pexels.com/photos/13201411/pexels-photo-13201411.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=13201411" },
               { title: "Dubai", description: "Imposto zero, off-plan e liquidez global.", imageSrc: "https://images.pexels.com/photos/36260020/pexels-photo-36260020.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=36260020" },
-              { title: "África do Sul", description: "Yields premium residencial e turismo.", imageSrc: "http://img.b2bpic.net/free-photo/close-up-modern-minimalist-desk_23-2148238604.jpg" },
+              { title: "África do Sul", description: "Yields premium residencial e turismo.", imageSrc: "https://images.pexels.com/photos/32349462/pexels-photo-32349462.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=32349462" },
               { title: "Análise CPS", description: "Metodologia de due diligence rigorosa.", imageSrc: "http://img.b2bpic.net/free-photo/male-hand-holding-project-plan-statistics-screen-close-up_1163-5283.jpg" },
               { title: "Conectividade", description: "Rede global de parceiros locais.", imageSrc: "http://img.b2bpic.net/free-photo/empty-luxurious-corporate-high-end-office-designed-ceo-leader_482257-101437.jpg" },
             ]}
