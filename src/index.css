@@ -8,12 +8,12 @@
   --background: #0a0a0a;
   --card: #1a1a1a;
   --foreground: #ffffff;
-  --primary-cta: #1f7cff;
+  --primary-cta: #e34400;
   --primary-cta-text: #ffffff;
   --secondary-cta: #010101;
   --secondary-cta-text: #ffffff;
-  --accent: #1f7cff;
-  --background-accent: #f96b2f;
+  --accent: #737373;
+  --background-accent: #e34400;
 
   /* @layout/border-radius/rounded */
   --radius: 1rem;
