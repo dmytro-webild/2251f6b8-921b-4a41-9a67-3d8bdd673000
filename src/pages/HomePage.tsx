@@ -45,7 +45,7 @@ export default function HomePage() {
             description="Análise técnica detalhada aplicada aos mercados mais resilientes do mundo."
             items={[
               { title: "Reino Unido", description: "BTL, HMO, BRRR e ativos comerciais.", imageSrc: "http://img.b2bpic.net/free-photo/real-estate-housing-brokerage-concept_53876-120663.jpg" },
-              { title: "Portugal", description: "Golden Visa, arrendamento curto, valorização costeira.", imageSrc: "http://img.b2bpic.net/free-photo/female-assistant-writing-data-documents-taking-notes-papers-create-annual-report-executive-employee-planning-investment-with-analytics-statistics-laptop-files_482257-67059.jpg" },
+              { title: "Portugal", description: "Golden Visa, arrendamento curto, valorização costeira.", imageSrc: "https://images.pexels.com/photos/25204900/pexels-photo-25204900.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=25204900" },
               { title: "Cabo Verde", description: "Rendimento emergente, turismo e acessibilidade.", imageSrc: "http://img.b2bpic.net/free-photo/business-messy-creative-strategy-education-occupation-concept_53876-42755.jpg" },
               { title: "Dubai", description: "Imposto zero, off-plan e liquidez global.", imageSrc: "http://img.b2bpic.net/free-photo/three-office-men-estimating-mock-up-model-future-terraced-house-caucasian-engineer-glasses-holding-miniature-smiling-other-colleagues-suits-looking-tiny-house-with-interest_273609-5766.jpg" },
               { title: "África do Sul", description: "Yields premium residencial e turismo.", imageSrc: "http://img.b2bpic.net/free-photo/close-up-modern-minimalist-desk_23-2148238604.jpg" },
