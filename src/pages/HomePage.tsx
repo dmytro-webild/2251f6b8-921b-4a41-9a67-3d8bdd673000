@@ -46,7 +46,7 @@ export default function HomePage() {
             items={[
               { title: "Reino Unido", description: "BTL, HMO, BRRR e ativos comerciais.", imageSrc: "https://images.pexels.com/photos/34493328/pexels-photo-34493328.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=34493328" },
               { title: "Portugal", description: "Golden Visa, arrendamento curto, valorização costeira.", imageSrc: "https://images.pexels.com/photos/16061716/pexels-photo-16061716.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=16061716" },
-              { title: "Cabo Verde", description: "Rendimento emergente, turismo e acessibilidade.", imageSrc: "http://img.b2bpic.net/free-photo/business-messy-creative-strategy-education-occupation-concept_53876-42755.jpg" },
+              { title: "Cabo Verde", description: "Rendimento emergente, turismo e acessibilidade.", imageSrc: "https://images.pexels.com/photos/13201411/pexels-photo-13201411.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=13201411" },
               { title: "Dubai", description: "Imposto zero, off-plan e liquidez global.", imageSrc: "https://images.pexels.com/photos/36260020/pexels-photo-36260020.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=36260020" },
               { title: "África do Sul", description: "Yields premium residencial e turismo.", imageSrc: "http://img.b2bpic.net/free-photo/close-up-modern-minimalist-desk_23-2148238604.jpg" },
               { title: "Análise CPS", description: "Metodologia de due diligence rigorosa.", imageSrc: "http://img.b2bpic.net/free-photo/male-hand-holding-project-plan-statistics-screen-close-up_1163-5283.jpg" },
